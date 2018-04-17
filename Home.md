@@ -1,4 +1,5 @@
 [Этот текст на русском языке](https://github.com/merecoin/wiki/wiki/main_RU)
+
 [用中文](https://github.com/merecoin/wiki/wiki/main_CN)
 
 #### The Merecoin project offers a service for creating an individual crypto-coin for your business or brand.
