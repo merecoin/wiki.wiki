@@ -6,7 +6,7 @@ This coin is a fully functional Bitcoin or Litecoin clone of your choice.
  
 **Sample 2:** https://github.com/merecoin/halfcoin
 
-**Term of execution:** not more than one week.
+**Term of execution:** less than one week.
 
 **Package price:** from 0.015 BTC.
 
