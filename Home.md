@@ -1,3 +1,5 @@
+[Этот текст на русском языке](https://github.com/merecoin/wiki/wiki/main_RU)
+
 The Merecoin project offers a service for creating an individual crypto-coin for your business or brand.
 
 This coin is a fully functional Bitcoin or Litecoin clone of your choice.
