@@ -2,7 +2,8 @@ The Merecoin project offers a service for creating an individual crypto-coin for
 
 This coin is a fully functional Bitcoin or Litecoin clone of your choice.
 
-Sample 1: https://github.com/merecoin/merecoin 
+Sample 1: https://github.com/merecoin/merecoin
+ 
 Sample 2: https://github.com/merecoin/halfcoin
 
 **Term of execution:** not more than one week.
