@@ -13,7 +13,9 @@ Merecoin 项目提供为您的企业或品牌创建个人加密硬币的服务�
 最低套餐的成本包括：
 
 1.用独特的名字和重磅炸弹创造一个全功能的比特币或莱特币克隆的加密硬币。
+
 2.使用支持CPU采集的Windows图形界面版本0.8构建客户端。示例：https://github.com/merecoin/halfcoin/releases  
+
 3.你得到所有的源代码。
 
 地址：merecoin@gmail.com
