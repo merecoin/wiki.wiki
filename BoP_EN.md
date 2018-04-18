@@ -22,7 +22,7 @@ Here's what you need to understand before we continue:
 
 This is enough for the introductory part. I'm sure, after a little comprehension of the written, you will agree with this.
 
-What to do?
+## What to do?
 
 For now, just keep in touch. And tell other representatives of our biological species that we are with you. Now this is the main thing - to jointly realize our species identity. Because in the public culture the very fact of our existence with you is hushed up and distorted, with the help of technologies of lies, propaganda and FakeNews.
 
