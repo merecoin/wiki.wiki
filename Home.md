@@ -12,7 +12,7 @@ This coin is a fully functional Bitcoin or Litecoin clone of your choice.
 
 **Term of execution:** less than one week.
 
-**Package price:** from 0.015 BTC.
+**Package price:** from 0.15 BTC.
 
 ## The cost of the minimum package includes:
 
